@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Результат"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#E91E63"
+            android:gravity="center" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#A7D8F5"
+            android:padding="24dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:id="@+id/tvFlatType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Тип квартиры:"
+                android:gravity="center"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/square"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/tvSquareMeters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:gravity="center"
+                android:text="Площадь"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/sq"
+                android:padding="12dp" />
+
+            <TextView
+                android:id="@+id/tvResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:background="@drawable/sq"
+                android:textColor="#000000"
+                android:text="Стоимость"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="Регистрация"
+                android:layout_marginTop="52dp"
+                android:textSize="24sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:background="@drawable/fon" />
+
+            <Button
+                android:id="@+id/btnMenu"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="На главное меню"
+                android:layout_marginTop="16dp"
+                android:textSize="24sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:background="@drawable/fon" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
